@@ -1,0 +1,26 @@
+[package]
+name = "aether-core"
+version = "0.1.0"
+edition = "2021"
+description = "AetherLoader core: CEF hooking, V8 bridge, plugin runtime"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+retour = { workspace = true }
+libloading = { workspace = true }
+notify = { workspace = true }
+semver = { workspace = true }
+rusqlite = { workspace = true }
+futures = { workspace = true }
+
+[target.'cfg(windows)'.dependencies]
+windows = { workspace = true }
+
+[lib]
+name = "aether_core"
+crate-type = ["rlib"]

@@ -1,0 +1,9 @@
+{
+  "id": "com.example.custom-theme",
+  "name": "Custom Theme",
+  "version": "1.0.0",
+  "description": "CSS injection example to restyle the League client UI",
+  "author": "example",
+  "entry": "dist/index.js",
+  "permissions": ["lcu:read", "fs:read"]
+}

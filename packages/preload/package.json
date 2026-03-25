@@ -1,0 +1,17 @@
+{
+  "name": "@aether/preload",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AetherLoader preload scripts — injected into the League Client CEF context",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch"
+  },
+  "dependencies": {
+    "@aether/types": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0"
+  }
+}

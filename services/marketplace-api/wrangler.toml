@@ -1,0 +1,20 @@
+name = "aether-marketplace"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "aether-marketplace"
+database_id = "placeholder-replace-after-wrangler-d1-create"
+
+[[r2_buckets]]
+binding = "STORAGE"
+bucket_name = "aether-plugins"
+
+[vars]
+ENVIRONMENT = "development"
+JWT_SECRET = "change-me-in-production"
+
+[dev]
+port = 8787

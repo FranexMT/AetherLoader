@@ -1,0 +1,23 @@
+[package]
+name = "aether-dll"
+version = "0.1.0"
+edition = "2021"
+description = "AetherLoader injected DLL"
+
+[dependencies]
+aether-core = { path = "../aether-core" }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+
+[target.'cfg(windows)'.dependencies]
+windows = { workspace = true }
+
+[lib]
+name = "aether_dll"
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
+panic = "abort"

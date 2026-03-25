@@ -1,0 +1,9 @@
+{
+  "id": "com.example.champion-stats",
+  "name": "Champion Stats",
+  "version": "1.0.0",
+  "description": "Shows champion win rates and ban stats overlay during champ select",
+  "author": "example",
+  "entry": "dist/index.js",
+  "permissions": ["lcu:read", "dom:unrestricted"]
+}

@@ -1,0 +1,46 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/aether-core",
+    "crates/aether-inject",
+    "crates/aether-dll",
+    "crates/aether-cli",
+    "packages/desktop/src-tauri",
+]
+
+[workspace.dependencies]
+# Windows API
+windows = { version = "0.58", features = [
+    "Win32_System_Threading",
+    "Win32_System_Memory",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_Security",
+    "Win32_Foundation",
+    "Win32_System_Diagnostics_ToolHelp",
+] }
+
+# Core utilities
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+thiserror = "2"
+anyhow = "1"
+
+# Injection & hooking
+retour = { version = "0.3", features = ["static-detour"] }
+libloading = "0.8"
+
+# Plugin system
+notify = "7"
+semver = { version = "1", features = ["serde"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+
+# CLI
+clap = { version = "4", features = ["derive", "env"] }
+include_dir = "0.7"
+
+# Async
+futures = "0.3"

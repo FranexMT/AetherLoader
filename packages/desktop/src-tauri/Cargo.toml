@@ -1,0 +1,27 @@
+[package]
+name = "aether-desktop"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "aether_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "aether-desktop"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-default"] }
+tauri-plugin-shell = "2"
+tauri-plugin-updater = "2"
+aether-inject = { path = "../../../crates/aether-inject" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }

@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+/* LoL-inspired design tokens */
+@theme {
+  --color-aether-gold: #c8aa6e;
+  --color-aether-gold-light: #f0e6d3;
+  --color-aether-gold-dark: #785a28;
+  --color-aether-blue: #0bc4e3;
+  --color-aether-blue-dark: #005a82;
+  --color-aether-bg: #010a13;
+  --color-aether-surface: #0a1428;
+  --color-aether-surface-2: #0e1f36;
+  --color-aether-border: #1e2d3d;
+  --color-aether-text: #a9b8cc;
+  --color-aether-text-muted: #5b6475;
+
+  --font-family-display: "Beaufort for LOL", "BeaufortforLOL-Bold", serif;
+  --font-family-body: "Spiegel", "SpiegelSemiBold", "Arial", sans-serif;
+}
+
+/* Base reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background-color: var(--color-aether-bg);
+  color: var(--color-aether-text);
+  font-family: var(--font-family-body);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-aether-surface); }
+::-webkit-scrollbar-thumb {
+  background: var(--color-aether-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--color-aether-gold-dark); }
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid var(--color-aether-gold);
+  outline-offset: 2px;
+}
+
+/* Selection */
+::selection {
+  background-color: var(--color-aether-gold-dark);
+  color: var(--color-aether-gold-light);
+}
+
+/* Aether-specific utility classes */
+.aether-panel {
+  background: var(--color-aether-surface);
+  border: 1px solid var(--color-aether-border);
+  border-radius: 4px;
+}
+
+.aether-panel-2 {
+  background: var(--color-aether-surface-2);
+  border: 1px solid var(--color-aether-border);
+  border-radius: 4px;
+}
+
+.text-gold { color: var(--color-aether-gold); }
+.text-gold-light { color: var(--color-aether-gold-light); }
+.text-muted { color: var(--color-aether-text-muted); }
+.border-aether { border-color: var(--color-aether-border); }
+
+/* Gold separator line */
+.aether-divider {
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--color-aether-gold-dark),
+    var(--color-aether-gold),
+    var(--color-aether-gold-dark),
+    transparent
+  );
+}
+
+/* Button base */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 16px;
+  border-radius: 2px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  border: none;
+  user-select: none;
+}
+
+.btn-primary {
+  background: linear-gradient(to bottom, var(--color-aether-gold), var(--color-aether-gold-dark));
+  color: #010a13;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(to bottom, var(--color-aether-gold-light), var(--color-aether-gold));
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--color-aether-text);
+  border: 1px solid var(--color-aether-border);
+}
+
+.btn-ghost:hover {
+  border-color: var(--color-aether-gold-dark);
+  color: var(--color-aether-gold);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

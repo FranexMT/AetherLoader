@@ -1,0 +1,9 @@
+{
+  "id": "com.example.auto-accept",
+  "name": "Auto Accept",
+  "version": "1.0.0",
+  "description": "Automatically accepts match-found popups via LCU WebSocket",
+  "author": "example",
+  "entry": "dist/index.js",
+  "permissions": ["lcu:read", "lcu:write"]
+}

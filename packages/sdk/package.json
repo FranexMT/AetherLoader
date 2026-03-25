@@ -1,0 +1,17 @@
+{
+  "name": "@aether/sdk",
+  "version": "0.1.0",
+  "description": "AetherLoader plugin SDK — runtime helpers and base classes",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@aether/types": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  },
+  "license": "MIT"
+}

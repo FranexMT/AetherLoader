@@ -1,0 +1,22 @@
+[package]
+name = "aether-cli"
+version = "0.1.0"
+edition = "2021"
+description = "AetherLoader CLI for plugin scaffolding and publishing"
+
+[dependencies]
+aether-inject = { path = "../aether-inject" }
+clap = { workspace = true }
+include_dir = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
+semver = { workspace = true }
+notify = { workspace = true }
+
+[[bin]]
+name = "aether"
+path = "src/main.rs"

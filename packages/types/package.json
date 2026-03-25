@@ -1,0 +1,16 @@
+{
+  "name": "@aether/types",
+  "version": "0.1.0",
+  "description": "TypeScript type definitions for AetherLoader plugin SDK",
+  "main": "src/index.d.ts",
+  "types": "src/index.d.ts",
+  "files": ["src"],
+  "scripts": {
+    "build": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  },
+  "keywords": ["aetherloader", "league-of-legends", "plugin", "types"],
+  "license": "MIT"
+}

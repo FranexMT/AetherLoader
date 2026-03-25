@@ -1,0 +1,14 @@
+{
+  "name": "custom-theme-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "aether build",
+    "dev": "aether dev"
+  },
+  "devDependencies": {
+    "@aether/types": "workspace:*",
+    "@aether/sdk": "workspace:*",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "com.example.profile-backgrounds",
+  "name": "Profile Backgrounds",
+  "version": "1.0.0",
+  "description": "Set custom profile background images using DataStore persistence",
+  "author": "example",
+  "entry": "dist/index.js",
+  "permissions": ["lcu:read", "lcu:write", "datastore"]
+}

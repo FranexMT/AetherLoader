@@ -1,0 +1,18 @@
+[package]
+name = "aether-inject"
+version = "0.1.0"
+edition = "2021"
+description = "AetherLoader process injection module"
+
+[dependencies]
+serde = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+
+[target.'cfg(windows)'.dependencies]
+windows = { workspace = true }
+
+[lib]
+name = "aether_inject"
+crate-type = ["rlib"]
